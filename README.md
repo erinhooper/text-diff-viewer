@@ -10,3 +10,5 @@ A simple tool for comparing two text documents.
 
 ## Purpose
 To help users find changes between texts.
+## Usage
+Enter two text versions to identify and review their differences.
