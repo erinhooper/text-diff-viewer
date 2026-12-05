@@ -12,3 +12,5 @@ A simple tool for comparing two text documents.
 To help users find changes between texts.
 ## Usage
 Enter two text versions to identify and review their differences.
+## Project Goals
+Make differences between text versions easier to identify.
