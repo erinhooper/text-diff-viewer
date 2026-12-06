@@ -14,3 +14,6 @@ To help users find changes between texts.
 Enter two text versions to identify and review their differences.
 ## Project Goals
 Make differences between text versions easier to identify.
+## Key Benefits
+- Clear text comparisons
+- Easier change identification
