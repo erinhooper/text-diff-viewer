@@ -17,3 +17,5 @@ Make differences between text versions easier to identify.
 ## Key Benefits
 - Clear text comparisons
 - Easier change identification
+## Future Improvements
+- Add improved text difference highlighting.
