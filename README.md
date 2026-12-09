@@ -19,3 +19,5 @@ Make differences between text versions easier to identify.
 - Easier change identification
 ## Future Improvements
 - Add improved text difference highlighting.
+## Usage Tips
+Use comparable text versions for meaningful results.
