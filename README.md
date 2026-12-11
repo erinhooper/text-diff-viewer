@@ -21,3 +21,5 @@ Make differences between text versions easier to identify.
 - Add improved text difference highlighting.
 ## Usage Tips
 Use comparable text versions for meaningful results.
+## Maintenance Notes
+Check text comparison and difference detection.
